@@ -25,7 +25,7 @@
 
         <service
             android:name=".GuardService"
-            android:exported="false"
+            android:exported="true"
             android:label="حارس GOAL &amp; MOT"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
             <intent-filter>
